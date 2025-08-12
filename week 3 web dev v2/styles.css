@@ -1,0 +1,56 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Styles for the header element */
+header {
+    background-color: #3f72af;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0; /* Consistent vertical padding */
+}
+
+/* Styles for the main content container using a class selector */
+.container {
+    max-width: 800px;
+    margin: 20px auto; /* Centers the container and adds consistent vertical spacing */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Base styles for all elements with the class 'styled-box' */
+.styled-box {
+    background-color: #dbe2ef;
+    border: 2px solid #061c3b;
+    border-radius: 6px;
+    padding: 15px; /* Consistent padding inside the box */
+    margin-bottom: 20px; /* Consistent margin for spacing between boxes */
+}
+
+/* Specific styling for the first box */
+
+    /* No additional styling needed, it inherits from .styled-box */
+
+
+/* Specific styling for the second box, demonstrating different colors */
+.box-2 {
+    background-color: #f9f7f7;
+    border-color: #110424;
+}
+
+/* Styles for the footer element */
+footer {
+    background-color: #112d4e;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0; /* Consistent vertical padding */
+    margin-top: 30px; /* Consistent spacing above the footer */
+}
